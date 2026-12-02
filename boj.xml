@@ -5,34 +5,34 @@
     <link>https://www.boj.or.jp/en/rss/whatsnew.xml</link>
     <description>mirror with full texts</description>
     <item>
+      <title>Japanese Government Bonds Held by the Bank of Japan</title>
+      <link>http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx</link>
+      <description>Japanese Government Bonds Held by the Bank of Japan</description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Collateral Accepted by the Bank of Japan (End of Nov.)</title>
+      <link>http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx</link>
+      <description>Collateral Accepted by the Bank of Japan (End of Nov.)</description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Bank of Japan Accounts (November 30)</title>
+      <link>http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm</link>
+      <description>Bank of Japan Accounts (November 30)</description>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Average Contract Interest Rates on Loans and Discounts (Oct.)</title>
+      <link>http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf</link>
+      <description>Average Contract Interest Rates on Loans and Discounts (Oct.)</description>
+      <pubDate>Wed, 02 Dec 2026 08:50:00 +0900</pubDate>
+    </item>
+    <item>
       <title>Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)</title>
       <link>http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm</link>
       <description>Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)</description>
       <pubDate>Mon, 30 Nov 2026 10:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)</title>
-      <link>http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm</link>
-      <description>Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)</description>
-      <pubDate>Thu, 26 Nov 2026 10:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Japanese Government Bonds Held by the Bank of Japan</title>
-      <link>http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx</link>
-      <description>Japanese Government Bonds Held by the Bank of Japan</description>
-      <pubDate>Wed, 25 Nov 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Bank of Japan Accounts (November 20)</title>
-      <link>http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm</link>
-      <description>Bank of Japan Accounts (November 20)</description>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Average Contract Interest Rates on Loans and Discounts (Sept.)</title>
-      <link>http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf</link>
-      <description>Average Contract Interest Rates on Loans and Discounts (Sept.)</description>
-      <pubDate>Wed, 25 Nov 2026 08:50:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
