@@ -5,6 +5,12 @@
     <link>https://www.boj.or.jp/en/rss/whatsnew.xml</link>
     <description>mirror with full texts</description>
     <item>
+      <title>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</title>
+      <link>http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm</link>
+      <description>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</description>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>Warning against Scams Using the Bank of Japan's Name</title>
       <link>http://www.boj.or.jp/en/about/organization/notice/index.htm</link>
       <description>The Bank of Japan is warning the public about scams using the Bank's name or claiming to be a member of staff in attempts to fraudulently obtain money, property, or personal financial information such as bank account information. In some of these scams, fraudsters solicit investments on a bogus website using the Bank's name. The Bank's staff would never request such information, collect payment cards, cash, or the like, nor solicit investments on the Bank's website. The Bank does not offer deposit accounts to individuals or corporate entities other than financial institutions.
@@ -33,12 +39,6 @@ If you receive any suspicious communication using the Bank's name or claiming to
       <link>http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx</link>
       <description>Market Operations by the Bank of Japan (Nov.)</description>
       <pubDate>Mon, 07 Dec 2026 08:50:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Japanese Government Bonds Held by the Bank of Japan</title>
-      <link>http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx</link>
-      <description>Japanese Government Bonds Held by the Bank of Japan</description>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
