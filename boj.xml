@@ -5,6 +5,12 @@
     <link>https://www.boj.or.jp/en/rss/whatsnew.xml</link>
     <description>mirror with full texts</description>
     <item>
+      <title>Bank of Japan Accounts (December 10)</title>
+      <link>http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm</link>
+      <description>Bank of Japan Accounts (December 10)</description>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</title>
       <link>http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm</link>
       <description>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</description>
@@ -32,12 +38,6 @@ If you receive any suspicious communication using the Bank's name or claiming to
       <title>Bank of Japan's Transactions with the Government (Nov.)</title>
       <link>http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf</link>
       <description>Bank of Japan's Transactions with the Government (Nov.)</description>
-      <pubDate>Mon, 07 Dec 2026 08:50:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Market Operations by the Bank of Japan (Nov.)</title>
-      <link>http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx</link>
-      <description>Market Operations by the Bank of Japan (Nov.)</description>
       <pubDate>Mon, 07 Dec 2026 08:50:00 +0900</pubDate>
     </item>
   </channel>
