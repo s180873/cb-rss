@@ -5,12 +5,6 @@
     <link>https://www.bankofengland.co.uk/rss/news</link>
     <description>mirror with full texts</description>
     <item>
-      <title>Monetary Policy Committee dates for 2028</title>
-      <link>https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028</link>
-      <description>Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 Z</pubDate>
-    </item>
-    <item>
       <title>Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes</title>
       <link>https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026</link>
       <description>At its meeting ending on 16 December 2026, the Monetary Policy Committee (MPC) voted by a majority of 5-4 to maintain Bank Rate at 4%. Four members voted to increase Bank Rate by 0.25 percentage points, to 4.25%.
@@ -28,6 +22,12 @@ Having increased Bank Rate in November, the Committee judges that the evidence s
 3: Crack spreads – the difference between the prices of refined petroleum products and Brent crude oil – had fallen sharply since the November Report, reflecting increased refined product flows out of the Middle East, unusually high levels of refinery output elsewhere in the world, seasonal factors, and stock releases which may not be sustainable. Crack spreads had returned to around pre-conflict levels for gasoline but remained higher for diesel and jet fuel.
 
 4: Increases in oil, gas and refined oil product prices since the start of the conflict were already having a direct impact on consumer price inflation in major economies. In contrast, the indirect impact of the energy shock, on consumer goods prices through firms’ supply chains, had been limited so far in the euro area and the United States, as in the United Kingdom. These indirect effects were neverthel</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 Z</pubDate>
+    </item>
+    <item>
+      <title>Monetary Policy Committee dates for 2028</title>
+      <link>https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028</link>
+      <description>Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.</description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 Z</pubDate>
     </item>
     <item>
@@ -53,12 +53,6 @@ Monetary policy is not on a pre-set path. The Committee will continue to assess 
       <link>https://www.bankofengland.co.uk/letter/2026/mpc-remit-2026</link>
       <description>Remit for the Monetary Policy Committee - October 2026</description>
       <pubDate>Wed, 28 Oct 2026 14:16:49 Z</pubDate>
-    </item>
-    <item>
-      <title>Monetary Policy Committee dates for 2027</title>
-      <link>https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027</link>
-      <description>Monetary Policy Committee dates for 2027</description>
-      <pubDate>Thu, 17 Sep 2026 14:30:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
