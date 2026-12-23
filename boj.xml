@@ -5,6 +5,12 @@
     <link>https://www.boj.or.jp/en/rss/whatsnew.xml</link>
     <description>mirror with full texts</description>
     <item>
+      <title>Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</title>
+      <link>http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf</link>
+      <description>Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</description>
+      <pubDate>Wed, 23 Dec 2026 08:50:00 +0900</pubDate>
+    </item>
+    <item>
       <title>Japanese Government Bonds Held by the Bank of Japan</title>
       <link>http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx</link>
       <description>Japanese Government Bonds Held by the Bank of Japan</description>
@@ -27,12 +33,6 @@
       <link>http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm</link>
       <description>Bank of Japan Accounts (December 10)</description>
       <pubDate>Mon, 14 Dec 2026 10:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</title>
-      <link>http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm</link>
-      <description>(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases</description>
-      <pubDate>Thu, 10 Dec 2026 11:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
