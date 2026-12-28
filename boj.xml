@@ -5,6 +5,12 @@
     <link>https://www.boj.or.jp/en/rss/whatsnew.xml</link>
     <description>mirror with full texts</description>
     <item>
+      <title>Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026</title>
+      <link>http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf</link>
+      <description>Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026</description>
+      <pubDate>Mon, 28 Dec 2026 08:50:00 +0900</pubDate>
+    </item>
+    <item>
       <title>Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</title>
       <link>http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf</link>
       <description>Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</description>
@@ -27,12 +33,6 @@
       <link>http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx</link>
       <description>Japanese Government Bonds Held by the Bank of Japan</description>
       <pubDate>Mon, 14 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Bank of Japan Accounts (December 10)</title>
-      <link>http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm</link>
-      <description>Bank of Japan Accounts (December 10)</description>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
